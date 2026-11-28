@@ -1,3 +1,29 @@
+# Changelog
+
+## Version 3.3.2
+
+### New
+
+* Replaced Normal gamma correct wit txtmapColorSpaceTool: A broader tool that allows to change the gamma or color space of all the maps of the selected material property. Can select all the maps in the scene, the active SME view, the classic material editor slots or the materials of the current selection.
+* Added an improved version of Adv. path manager (free tool) to the extras installation category. This tool allows to manage the paths of the scene assets, and can be used to fix missing textures, or to change the path of all the assets in a scene. Custom camera rendering resolution is now implemented as custom parameters visible in the modify command panel when the camera is selected.
+* Added a dialog to replace the default camera change: This dialog has thumbnail previews of the cameras in the scene. It also changes the render output and safe frames if the camera has a custom output resolution set. Add a shortcut to the dialog; for example CTRL+SHIFT+C to use it as replacemnent for the default camera change.
+* Replaced the (old) toolbox floater UIs for guides and transform tools with a single improved one, based in Qt. Intended as replacement for the Ribbon; the dialog can be configured to open when 3ds max starts. Also has a flexible width that allows to dock it with the command panel, for example.
+* Added a new custom object for measurements: Now when using the "Renderable dimension objects" in the measurements history dialog, the dimension objects are created as a custom object that can be modified in the modify command panel. The custom object has parameters to change the text size, arrow style, line thickness, and other properties.
+
+### Enhancements
+
+* Vertex align tool now supports to lock the vertex position to a specific axis when aligning. This is useful when you want to align vertices along a line but keep them at their original height or depth.
+* Camera manager: Added a thumbnail preview of the scene cameras in the selection list. Several improvements to the UI and performance.
+* Eyedropper now has a quick layer match tool.
+* Eyedropper material mode: For editable polys, it is now possible to apply the material to the selected faces only (when sub-selection mode is active), instead of the entire object.
+* Some minor menus rearrangements.
+* Improved the visual representation of arcs and circles in the measure tools.
+
+### Fixes
+
+* Fixed a problem with camera manager that caused the tool to fail when the dialog is open and the opened scene changes.
+* Fixed a problem with camera manager that caused the tool to fail when the dialog is closed and new objects are created.
+
 ## Version 3.3.1
 
 ### Fixes
